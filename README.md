@@ -3,9 +3,7 @@ Este proyecto analiza datos simulados de pacientes utilizando la clasificación 
 ## **Objetivo**
 Identificar las enfermedades más frecuentes y su relación con variables como su edad y sexo.
 ## Herramientas
-Python
-pandas
-matplotlib
+Python, pandas, matplotlib
 ## Resultados
 La diabetes tipo 2 (E11) es la enfermedad más frecuente
 Se identificaron pratones por edad y sexo 
